@@ -1,0 +1,12 @@
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+params.clnr
+cleanerConfig.json
+my_array.json
+CleanerApp.pyz
+17.05-copy.py
